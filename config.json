@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "filterperify",
+        "uuid": 2503230,
+        "checksum": "h28upu"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
